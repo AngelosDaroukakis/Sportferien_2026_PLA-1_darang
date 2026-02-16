@@ -15,7 +15,7 @@ Aktuell ist das Projekt funktionsfähig und bildet eine solide Grundlage für sp
 1. Repository herunterladen oder klonen:
 
    ```bash
-   git clone [Repository-URL]
+   git clone https://github.com/AngelosDaroukakis/Sportferien_2026_PLA-1_darang/tree/main
 
 # Benötigte Python-Pakete installieren:
 
