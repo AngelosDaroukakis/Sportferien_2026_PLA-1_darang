@@ -40,9 +40,10 @@ python interface.py
 # Galerie im Browser öffnen:
 
 http://127.0.0.1:5000
-Beitrag leisten (Contributing)
 
-# Beiträge sind willkommen. Wenn du helfen möchtest:
+# Beitrag leisten (Contributing)
+
+Beiträge sind willkommen. Wenn du helfen möchtest:
 
 Erstelle ein Issue für Bugs oder neue Ideen
 
